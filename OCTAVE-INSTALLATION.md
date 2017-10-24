@@ -16,5 +16,5 @@ When you get the above command type your password beside is to(:) even though it
 
 4. Installation will be processing..........it takes 3-5 minutes approx.
 
-5. Now you are done with your procedure...
+5. Now you are done with your process...
 
